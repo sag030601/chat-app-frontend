@@ -1,18 +1,19 @@
 import React from "react";
-import { BrowserRouter, Routes, Route } from "react-router-dom";
+// import { BrowserRouter, Routes, Route } from "react-router-dom";
+import {  Routes, Route } from "react-router-dom";
 // import Login from "./components/Login";
-import "./App.css";
+// import "./App.css";
 import Login from "./components/Login";
 import Home from "./components/Home";
 
 function App() {
   return (
-    <BrowserRouter>
+    // <BrowserRouter>
       <Routes>
         <Route path="/" element={<Login />} />
         <Route path="/home" element={<Home />} />
       </Routes>
-    </BrowserRouter>
+    // </BrowserRouter>
   );
 }
 
